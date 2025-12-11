@@ -23,6 +23,7 @@
 
 <div align="center" style="background-color:#afafaf;padding:60px;border-radius:0px 0px 80px 80px">
 <?php
+## Password: GaziCyber-HummingbirdsCT-2024
 
 if (isset($_POST["submit"])) {
 
